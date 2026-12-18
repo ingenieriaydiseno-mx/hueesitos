@@ -136,7 +136,7 @@
     .stones { padding-block: 72px; }
     .stones h2 { text-align: center; font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin-bottom: 8px; }
     .stones .intro { text-align: center; color: var(--muted); margin-bottom: 36px; }
-    .stones-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 24px; }
+    .stones-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; }
     .stone { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; }
     .stone-dot { width: 40px; height: 40px; border-radius: 50%; border: 1px solid #d9dcd8; box-shadow: inset -6px -8px 12px rgba(0,0,0,.22), inset 5px 6px 10px rgba(255,255,255,.35); }
     .stone h3 { font-size: 1rem; font-weight: 600; color: var(--green); }
@@ -281,7 +281,7 @@
             <a href="#collares" class="btn btn-green">Collares</a>
           </div>
           <div class="slide">
-            <img src="img/pulsera-cuarzo-rosa.jpg" alt="Pulseras de cuarzo rosa" loading="lazy">
+            <img src="img/pulseras-rubi.jpg" alt="Set de pulseras de chaquira vino y dorada" loading="lazy" style="object-position: center 45%">
             <a href="#pulseras" class="btn btn-green">Pulseras</a>
           </div>
           <div class="slide">
@@ -333,7 +333,7 @@
           <button class="arrow" data-scroll="pulseras" data-dir="-1" aria-label="Anterior">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg>
           </button>
-          <h2>Pulseras de piedras</h2>
+          <h2>Pulseras</h2>
           <button class="arrow" data-scroll="pulseras" data-dir="1" aria-label="Siguiente">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg>
           </button>
@@ -365,6 +365,7 @@
           <div class="stone"><span class="stone-dot" style="background:#2a2a2a"></span><div><h3>Piedra volcánica</h3><p>Porosa y ligera. Ponle una gota de tu aceite esencial.</p></div></div>
           <div class="stone"><span class="stone-dot" style="background:#f3ede4"></span><div><h3>Perla</h3><p>Natural y única: cada una tiene su forma y brillo.</p></div></div>
           <div class="stone"><span class="stone-dot" style="background:#151515"></span><div><h3>Ónix</h3><p>Negro profundo. Elegante, combina con todo.</p></div></div>
+          <div class="stone"><span class="stone-dot" style="background:#e2683a"></span><div><h3>Chaquira</h3><p>Cuentas finas de colores con detalles dorados. Se usan varias juntas.</p></div></div>
           <div class="stone"><span class="stone-dot" style="background:#b03c42"></span><div><h3>Sagrado corazón</h3><p>Dije dorado de tradición mexicana, símbolo de amor y fe.</p></div></div>
         </div>
       </div>
@@ -462,6 +463,7 @@
     // img: archivo en la carpeta img/ · dot: color de la piedra principal
     const PRODUCTS = [
       { id: 1,  name: "Collar Sagrado Corazón",   cat: "collares", material: "Piedras verdes · dorado",    img: "collar-corazon-verde",     dot: "#3f8a6e", price: 350, tag: "Favorito" },
+      { id: 34, name: "Gargantilla Estrellas",    cat: "collares", material: "Cuentas, perlas y estrellas doradas", img: "gargantilla-estrellas", dot: "#6b6b70", price: 300, tag: "Nuevo" },
       { id: 2,  name: "Collar Corazón Rojo",      cat: "collares", material: "Coral y perlas · dorado",    img: "collar-corazon-rojo",      dot: "#b8323a", price: 350 },
       { id: 3,  name: "Collar Ágata y Corazón",   cat: "collares", material: "Ágata y perlas · dorado",    img: "collar-agata-corazon",     dot: "#a52a5c", price: 380 },
       { id: 17, name: "Collar Piedras y Perlas",  cat: "collares", material: "Piedras naturales y perlas", img: "collar-piedras-perlas",    dot: "#9b6f78", price: 380 },
@@ -469,8 +471,12 @@
       { id: 31, name: "Gargantilla de Perlas",    cat: "collares", material: "Perlas · cadena dorada",     img: "gargantilla-perlas",       dot: "#f1e7dc", price: 320, tag: "Nuevo" },
       { id: 32, name: "Collar Rosario de Perlas", cat: "collares", material: "Perlas, medalla y cruz",     img: "collar-rosario",           dot: "#d8b563", price: 420 },
       { id: 33, name: "Collar Perla Barroca",     cat: "collares", material: "Perla barroca · dorado",     img: "collar-perla-barroca",     dot: "#f3ede4", price: 300 },
-      { id: 20, name: "Pulsera Ojo de Tigre",     cat: "pulseras", material: "Ojo de tigre",               img: "pulsera-ojo-tigre",        dot: "#7a4a1e", price: 180, tag: "Nuevo" },
-      { id: 21, name: "Pulsera Cuarzo Rosa",      cat: "pulseras", material: "Cuarzo rosa",                img: "pulsera-cuarzo-rosa",      dot: "#efc3c8", price: 180, tag: "Nuevo" },
+      { id: 40, name: "Set de Pulseras Rubí",     cat: "pulseras", material: "Chaquira vino, negra y dorada", img: "pulseras-rubi",       dot: "#7a1f2b", price: 250, tag: "Nuevo" },
+      { id: 41, name: "Set de Pulseras Mar",      cat: "pulseras", material: "Chaquira turquesa y plateada",  img: "pulseras-mar",        dot: "#6cc3c4", price: 250, tag: "Nuevo" },
+      { id: 42, name: "Set de Pulseras Rosa",     cat: "pulseras", material: "Chaquira rosa, lila y dorada",  img: "pulseras-rosa",       dot: "#e3a7b4", price: 250, tag: "Nuevo" },
+      { id: 43, name: "Set de Pulseras Coral",    cat: "pulseras", material: "Chaquira naranja y turquesa",   img: "pulseras-coral",      dot: "#e2683a", price: 250, tag: "Nuevo" },
+      { id: 20, name: "Pulsera Ojo de Tigre",     cat: "pulseras", material: "Ojo de tigre",               img: "pulsera-ojo-tigre",        dot: "#7a4a1e", price: 180 },
+      { id: 21, name: "Pulsera Cuarzo Rosa",      cat: "pulseras", material: "Cuarzo rosa",                img: "pulsera-cuarzo-rosa",      dot: "#efc3c8", price: 180 },
       { id: 22, name: "Pulsera Lapislázuli",      cat: "pulseras", material: "Lapislázuli",                img: "pulsera-lapislazuli",      dot: "#27408f", price: 180 },
       { id: 23, name: "Pulseras Amatista",        cat: "pulseras", material: "Amatista, cuarzo y ágata",   img: "pulseras-amatista",        dot: "#7d5aa6", price: 220 },
       { id: 24, name: "Pulsera Volcánica",        cat: "pulseras", material: "Piedra volcánica",           img: "pulsera-volcanica",        dot: "#2a2a2a", price: 180 },
