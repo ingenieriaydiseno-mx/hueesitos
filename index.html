@@ -254,10 +254,9 @@
     <div class="container">
       <a href="#collares">Collares</a>
       <a href="#pulseras">Pulseras</a>
-    <a href="#gargantillas">Gargantillas</a>
-    <a href="#aretes">Aretes</a>
-      <a href="#aretes">Aretes</a>
+      <a href="#brazaletes">Brazaletes</a>
       <a href="#gargantillas">Gargantillas</a>
+      <a href="#aretes">Aretes</a>
       <a href="#piedras">Piedras</a>
       <a href="#contacto">Contacto</a>
     </div>
@@ -269,6 +268,9 @@
     </button>
     <a href="#collares">Collares</a>
     <a href="#pulseras">Pulseras</a>
+    <a href="#brazaletes">Brazaletes</a>
+    <a href="#gargantillas">Gargantillas</a>
+    <a href="#aretes">Aretes</a>
     <a href="#piedras">Piedras</a>
     <a href="#contacto">Contacto</a>
   </nav>
@@ -358,7 +360,23 @@
       </div>
     </section>
 
-    <section class="shop mint" id="gargantillas">
+    <section class="shop mint" id="brazaletes">
+      <div class="container">
+        <div class="shop-head">
+          <button class="arrow" data-scroll="brazaletes" data-dir="-1" aria-label="Anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg>
+          </button>
+          <h2>Brazaletes</h2>
+          <button class="arrow" data-scroll="brazaletes" data-dir="1" aria-label="Siguiente">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="shop-all"><button class="link-all" data-all="brazaletes">Ver todo</button></div>
+        <div class="rail" id="rail-brazaletes"></div>
+      </div>
+    </section>
+
+    <section class="shop" id="gargantillas">
       <div class="container">
         <div class="shop-head">
           <button class="arrow" data-scroll="gargantillas" data-dir="-1" aria-label="Anterior">
@@ -374,7 +392,7 @@
       </div>
     </section>
 
-    <section class="shop" id="aretes">
+    <section class="shop mint" id="aretes">
       <div class="container">
         <div class="shop-head">
           <button class="arrow" data-scroll="aretes" data-dir="-1" aria-label="Anterior">
@@ -465,6 +483,7 @@
           <ul>
             <li><a href="#collares">Collares</a></li>
             <li><a href="#pulseras">Pulseras</a></li>
+            <li><a href="#brazaletes">Brazaletes</a></li>
             <li><a href="#gargantillas">Gargantillas</a></li>
             <li><a href="#aretes">Aretes</a></li>
             <li><a href="#piedras">Piedras</a></li>
@@ -551,10 +570,10 @@
       { id: 31, name: "Gargantilla de Perlas",    cat: "gargantillas", material: "Perlas · cadena dorada",     img: "gargantilla-perlas",       dot: "#f1e7dc", price: 320, tag: "Nuevo" },
       { id: 32, name: "Collar Rosario de Perlas", cat: "collares", material: "Perlas, medalla y cruz",     img: "collar-rosario",           dot: "#d8b563", price: 420 },
       { id: 33, name: "Collar Perla Barroca",     cat: "collares", material: "Perla barroca · dorado",     img: "collar-perla-barroca",     dot: "#f3ede4", price: 300 },
-      { id: 100, name: "Brazalete Tejido",        cat: "pulseras", material: "Dorado · tejido",              img: "brazalete-tejido",       dot: "#d4ad4a", price: 450, tag: "Nuevo" },
-      { id: 101, name: "Brazalete Líneas",        cat: "pulseras", material: "Dorado · seis aros",           img: "brazalete-lineas",       dot: "#d4ad4a", price: 420, tag: "Nuevo" },
-      { id: 102, name: "Brazalete Hojas",         cat: "pulseras", material: "Dorado · hojas de roble",      img: "brazalete-hojas-roble",  dot: "#d4ad4a", price: 450, tag: "Nuevo" },
-      { id: 103, name: "Brazalete Enredadera",    cat: "pulseras", material: "Dorado · ramas y hojas",       img: "brazalete-enredadera",   dot: "#d4ad4a", price: 450, tag: "Nuevo" },
+      { id: 100, name: "Brazalete Tejido",        cat: "brazaletes", material: "Dorado · tejido",              img: "brazalete-tejido",       dot: "#d4ad4a", price: 450, tag: "Nuevo" },
+      { id: 101, name: "Brazalete Líneas",        cat: "brazaletes", material: "Dorado · seis aros",           img: "brazalete-lineas",       dot: "#d4ad4a", price: 420, tag: "Nuevo" },
+      { id: 102, name: "Brazalete Hojas",         cat: "brazaletes", material: "Dorado · hojas de roble",      img: "brazalete-hojas-roble",  dot: "#d4ad4a", price: 450, tag: "Nuevo" },
+      { id: 103, name: "Brazalete Enredadera",    cat: "brazaletes", material: "Dorado · ramas y hojas",       img: "brazalete-enredadera",   dot: "#d4ad4a", price: 450, tag: "Nuevo" },
       { id: 70, name: "Pulsera Corazón Rosa",     cat: "pulseras", material: "Corazón rosa · cordón rojo",      img: "pulsera-corazon-rosa",     dot: "#f2a7c3", price: 220, tag: "Nuevo" },
       { id: 71, name: "Pulsera Corazón Turquesa", cat: "pulseras", material: "Corazón turquesa · cordón azul",  img: "pulsera-corazon-turquesa", dot: "#2f9aa0", price: 220, tag: "Nuevo" },
       { id: 72, name: "Pulsera Corazón Blanco",   cat: "pulseras", material: "Corazón blanco · cordón gris",    img: "pulsera-corazon-blanco",   dot: "#f4eeee", price: 220, tag: "Nuevo" },
@@ -745,6 +764,7 @@
     $("year").textContent = Math.max(2027, new Date().getFullYear());
     renderRail("collares");
     renderRail("pulseras");
+    renderRail("brazaletes");
     renderRail("gargantillas");
     renderRail("aretes");
     renderCart();
