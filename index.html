@@ -501,9 +501,9 @@
         <div>
           <h4>Novedades</h4>
           <p>Escríbenos y te avisamos de piezas nuevas y de dónde estaremos.</p>
+          <p style="margin-top:10px"><a href="#" data-ig style="text-decoration:underline">@artesanias_fiori11</a></p>
           <div style="margin-top:18px"><a href="#" class="btn btn-gold" data-wa>Escríbenos</a></div>
           <div class="socials">
-            <a href="#" data-fb aria-label="Facebook"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8Z"/></svg></a>
             <a href="#" data-ig aria-label="Instagram"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="#" data-wa aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"/></svg></a>
           </div>
@@ -539,8 +539,7 @@
     // ===== Datos de contacto: llena estos campos =====
     // WhatsApp con lada de país, solo números. Ej.: "5215512345678"
     const WHATSAPP = "";
-    const INSTAGRAM = "";  // Ej.: "https://instagram.com/fiori.joyeria"
-    const FACEBOOK = "";
+    const INSTAGRAM = "https://www.instagram.com/artesanias_fiori11/";
 
     // ===== Catálogo: edita nombres, precios y categorías =====
     // img: archivo en la carpeta img/ · dot: color de la piedra principal
@@ -743,7 +742,6 @@
       if (d.rm) { delete cart[d.rm]; renderCart(); }
       if ("close" in d) openCart(false);
       if ("ig" in d && !INSTAGRAM) { e.preventDefault(); toast("Pronto agregaremos nuestro Instagram"); }
-      if ("fb" in d && !FACEBOOK) { e.preventDefault(); toast("Pronto agregaremos nuestro Facebook"); }
     });
 
     $("openCart").onclick = () => openCart(true);
@@ -760,7 +758,6 @@
 
     setLinks("data-wa", waLink("Hola Fiori, me interesa una de sus piezas"));
     setLinks("data-ig", INSTAGRAM);
-    setLinks("data-fb", FACEBOOK);
     $("year").textContent = Math.max(2027, new Date().getFullYear());
     renderRail("collares");
     renderRail("pulseras");
