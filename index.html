@@ -546,12 +546,12 @@
     // ===== Catálogo: edita nombres, precios y categorías =====
     // img: archivo en la carpeta img/ · dot: color de la piedra principal
     const PRODUCTS = [
-      { id: 1,  name: "Collar Sagrado Corazón",   cat: "collares", material: "Piedras verdes · dorado",    img: "collar-corazon-verde",     dot: "#3f8a6e", price: 350, tag: "Favorito" },
-      { id: 50, name: "Collar Pez Tierra",        cat: "collares", material: "Doble hilo · piedras rosas y tierra", img: "collar-pez-tierra", dot: "#b97a8a", price: 420, tag: "Nuevo" },
-      { id: 51, name: "Collar Pez Noche",         cat: "collares", material: "Doble hilo · piedras negras y ámbar", img: "collar-pez-noche",  dot: "#2b2320", price: 420, tag: "Nuevo" },
-      { id: 52, name: "Collar Pez Mar",           cat: "collares", material: "Doble hilo · piedras azules y perla", img: "collar-pez-mar",    dot: "#7fbcc4", price: 420, tag: "Nuevo" },
-      { id: 53, name: "Collar Pez Verde",         cat: "collares", material: "Doble hilo · piedras verdes",         img: "collar-pez-verde",  dot: "#8fc4a3", price: 420, tag: "Nuevo" },
-      { id: 54, name: "Collar Pez Rosa",          cat: "collares", material: "Doble hilo · piedras rosas y perla",  img: "collar-pez-rosa",   dot: "#e9b7b4", price: 420, tag: "Nuevo" },
+      { id: 1,  name: "Collar Sagrado Corazón",   cat: "collares", material: "Piedras verdes · dorado",    img: "collar-corazon-verde",     dot: "#3f8a6e", price: 650, max: 750, tag: "Favorito" },
+      { id: 50, name: "Collar Pez Tierra",        cat: "collares", material: "Doble hilo · piedras rosas y tierra", img: "collar-pez-tierra", dot: "#b97a8a", price: 650, max: 750, tag: "Nuevo" },
+      { id: 51, name: "Collar Pez Noche",         cat: "collares", material: "Doble hilo · piedras negras y ámbar", img: "collar-pez-noche",  dot: "#2b2320", price: 650, max: 750, tag: "Nuevo" },
+      { id: 52, name: "Collar Pez Mar",           cat: "collares", material: "Doble hilo · piedras azules y perla", img: "collar-pez-mar",    dot: "#7fbcc4", price: 650, max: 750, tag: "Nuevo" },
+      { id: 53, name: "Collar Pez Verde",         cat: "collares", material: "Doble hilo · piedras verdes",         img: "collar-pez-verde",  dot: "#8fc4a3", price: 650, max: 750, tag: "Nuevo" },
+      { id: 54, name: "Collar Pez Rosa",          cat: "collares", material: "Doble hilo · piedras rosas y perla",  img: "collar-pez-rosa",   dot: "#e9b7b4", price: 650, max: 750, tag: "Nuevo" },
       { id: 60, name: "Gargantilla Corazón Rojo", cat: "gargantillas", material: "Chaquira roja y blanca · corazón", img: "choker-corazon-rojo",    dot: "#d8322f", price: 180, tag: "Nuevo" },
       { id: 61, name: "Gargantilla Noche Estrellada", cat: "gargantillas", material: "Chaquira negra · estrellas doradas", img: "choker-estrellas-negro", dot: "#151515", price: 200, tag: "Nuevo" },
       { id: 62, name: "Gargantilla Plata y Perlas", cat: "gargantillas", material: "Cristal gris, perlas y estrellas", img: "choker-plata-perlas",   dot: "#9a9ca3", price: 260, tag: "Nuevo" },
@@ -563,10 +563,10 @@
       { id: 34, name: "Gargantilla Estrellas",    cat: "gargantillas", material: "Cuentas, perlas y estrellas doradas", img: "gargantilla-estrellas", dot: "#6b6b70", price: 300, tag: "Nuevo" },
       { id: 35, name: "Collar Aro y Perla",       cat: "collares", material: "Perla barroca · cadena dorada", img: "collar-aro-perla",     dot: "#f1e7dc", price: 320, tag: "Nuevo" },
       { id: 36, name: "Gargantilla Multicolor",   cat: "gargantillas", material: "Piedras de colores y perlas",   img: "gargantilla-multicolor", dot: "#d9844a", price: 300, tag: "Nuevo" },
-      { id: 37, name: "Set Ojo de Tigre y Perla", cat: "collares", material: "Collar y pulsera · ojo de tigre", img: "set-ojo-tigre-perla", dot: "#7a4a1e", price: 450, tag: "Nuevo" },
-      { id: 2,  name: "Collar Corazón Rojo",      cat: "collares", material: "Coral y perlas · dorado",    img: "collar-corazon-rojo",      dot: "#b8323a", price: 350 },
-      { id: 3,  name: "Collar Ágata y Corazón",   cat: "collares", material: "Ágata y perlas · dorado",    img: "collar-agata-corazon",     dot: "#a52a5c", price: 380 },
-      { id: 17, name: "Collar Piedras y Perlas",  cat: "collares", material: "Piedras naturales y perlas", img: "collar-piedras-perlas",    dot: "#9b6f78", price: 380 },
+      { id: 37, name: "Set Ojo de Tigre y Perla", cat: "collares", material: "Collar y pulsera · ojo de tigre", img: "set-ojo-tigre-perla", dot: "#7a4a1e", price: 650, max: 750, tag: "Nuevo" },
+      { id: 2,  name: "Collar Corazón Rojo",      cat: "collares", material: "Coral y perlas · dorado",    img: "collar-corazon-rojo",      dot: "#b8323a", price: 650, max: 750 },
+      { id: 3,  name: "Collar Ágata y Corazón",   cat: "collares", material: "Ágata y perlas · dorado",    img: "collar-agata-corazon",     dot: "#a52a5c", price: 650, max: 750 },
+      { id: 17, name: "Collar Piedras y Perlas",  cat: "collares", material: "Piedras naturales y perlas", img: "collar-piedras-perlas",    dot: "#9b6f78", price: 650, max: 750 },
       { id: 30, name: "Gargantilla Negra",        cat: "gargantillas", material: "Ónix · cadena dorada",       img: "gargantilla-negra",        dot: "#151515", price: 280, tag: "Nuevo" },
       { id: 31, name: "Gargantilla de Perlas",    cat: "gargantillas", material: "Perlas · cadena dorada",     img: "gargantilla-perlas",       dot: "#f1e7dc", price: 320, tag: "Nuevo" },
       { id: 32, name: "Collar Rosario de Perlas", cat: "collares", material: "Perlas, medalla y cruz",     img: "collar-rosario",           dot: "#d8b563", price: 420 },
@@ -607,7 +607,7 @@
       { id: 25, name: "Pulsera Volcánica Blanca", cat: "pulseras", material: "Piedra volcánica blanca",    img: "pulsera-volcanica-blanca", dot: "#f2f0ec", price: 180 },
     ];
 
-    const money = n => "$" + n.toLocaleString("es-MX", { minimumFractionDigits: 2 });
+    const money = n => "$" + n.toLocaleString("es-MX", { maximumFractionDigits: 0 });
     const src = p => `img/${p.img}.jpg`;
     const byId = id => PRODUCTS.find(p => p.id == id);
 
@@ -637,19 +637,33 @@
           <h3>${p.name}</h3>
           <small>${p.material}</small>
           <div class="product-foot">
-            <span class="price">${money(p.price)}</span>
+            <span class="price">${priceText(p)}</span>
             <button class="add" data-add="${p.id}" aria-label="Agregar ${p.name} al pedido">Agregar</button>
           </div>
         </article>`).join("");
+    }
+
+    // Algunas piezas tienen rango de precio (price a max)
+    function priceText(p, q = 1) {
+      return p.max ? `${money(p.price * q)} – ${money(p.max * q)}` : money(p.price * q);
     }
 
     function cartTotal() {
       return Object.keys(cart).reduce((s, id) => s + cart[id] * byId(id).price, 0);
     }
 
+    function cartTotalMax() {
+      return Object.keys(cart).reduce((s, id) => s + cart[id] * (byId(id).max || byId(id).price), 0);
+    }
+
+    function totalText() {
+      const min = cartTotal(), max = cartTotalMax();
+      return min === max ? money(min) : `${money(min)} – ${money(max)}`;
+    }
+
     function orderMessage() {
-      const lines = Object.keys(cart).map(id => `• ${cart[id]} x ${byId(id).name} (${money(byId(id).price * cart[id])})`);
-      return `Hola Fiori, quiero hacer este pedido:\n${lines.join("\n")}\nTotal: ${money(cartTotal())}`;
+      const lines = Object.keys(cart).map(id => `• ${cart[id]} x ${byId(id).name} (${priceText(byId(id), cart[id])})`);
+      return `Hola Fiori, quiero hacer este pedido:\n${lines.join("\n")}\nTotal: ${totalText()}`;
     }
 
     function renderCart() {
@@ -657,7 +671,7 @@
       const count = ids.reduce((s, id) => s + cart[id], 0);
       $("cartCount").textContent = count;
       $("cartCount").dataset.empty = count === 0;
-      $("cartTotal").textContent = money(cartTotal());
+      $("cartTotal").textContent = totalText();
       $("checkout").href = waLink(orderMessage());
       $("cartItems").innerHTML = ids.length === 0
         ? `<div class="empty">Tu pedido está vacío.<br><br><a href="#collares" class="btn btn-green" data-close>Ver colección</a></div>`
@@ -675,7 +689,7 @@
                   </div>
                 </div>
                 <div style="text-align:right">
-                  <div class="price">${money(p.price * cart[id])}</div>
+                  <div class="price">${priceText(p, cart[id])}</div>
                   <button class="remove" data-rm="${id}">Eliminar</button>
                 </div>
               </div>`;
