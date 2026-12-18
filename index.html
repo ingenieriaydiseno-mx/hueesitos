@@ -189,6 +189,16 @@
     .toast.show { transform: translate(-50%, 0); }
 
 
+    /* Tarjeta de dirección */
+    .address { padding-block: 64px 8px; background: var(--white); }
+    .address-card { max-width: 460px; margin-inline: auto; background: var(--green); color: var(--white); padding: 32px 28px; border-radius: 4px; display: grid; gap: 14px; }
+    .address-card .pin { color: var(--gold); }
+    .address-card h3 { font-family: var(--logo); font-size: 1.6rem; letter-spacing: .04em; }
+    .address-card p { color: rgba(255,255,255,.88); }
+    .address-card .btn { width: 100%; }
+    .btn-outline { border: 1px solid rgba(255,255,255,.7); color: var(--white); }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; scroll-behavior: auto !important; }
       .marquee-track { animation: none; }
@@ -369,6 +379,18 @@
         <h2>SAN ÁNGEL</h2>
         <hr>
         <p>San Ángel TNT · San Ángel, 01000 Ciudad de México</p>
+      </div>
+    </section>
+
+    <section class="address">
+      <div class="container">
+        <div class="address-card">
+          <svg class="pin" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h3>Fiori en San Ángel</h3>
+          <p>San Ángel TNT<br>San Ángel, 01000<br>Ciudad de México, CDMX</p>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=San+%C3%81ngel+TNT%2C+San+%C3%81ngel%2C+01000+Ciudad+de+M%C3%A9xico%2C+CDMX" target="_blank" rel="noopener" class="btn btn-gold">Abrir en Google Maps</a>
+          <a href="https://waze.com/ul?q=San+%C3%81ngel+TNT%2C+San+%C3%81ngel%2C+01000+Ciudad+de+M%C3%A9xico%2C+CDMX&amp;navigate=yes" target="_blank" rel="noopener" class="btn btn-outline">Abrir en Waze</a>
+        </div>
       </div>
     </section>
 
