@@ -471,7 +471,7 @@
           </div>
         </div>
       </div>
-      <p class="copy">© <span id="year"></span> Fiori Joyería.</p>
+      <p class="copy">© <span id="year">2027</span> Fiori Joyería.</p>
     </div>
   </footer>
 
@@ -699,7 +699,7 @@
     setLinks("data-wa", waLink("Hola Fiori, me interesa una de sus piezas"));
     setLinks("data-ig", INSTAGRAM);
     setLinks("data-fb", FACEBOOK);
-    $("year").textContent = new Date().getFullYear();
+    $("year").textContent = Math.max(2027, new Date().getFullYear());
     renderRail("collares");
     renderRail("pulseras");
     renderRail("gargantillas");
