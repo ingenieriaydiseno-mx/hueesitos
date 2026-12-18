@@ -188,6 +188,25 @@
     .toast { position: fixed; top: 24px; left: 50%; transform: translate(-50%, -140px); max-width: calc(100% - 32px); text-align: center; background: var(--ink); color: var(--white); padding: 12px 22px; border-radius: 3px; font-size: .85rem; z-index: 120; transition: transform .35s; }
     .toast.show { transform: translate(-50%, 0); }
 
+    /* Cómo llegar */
+    .route { padding-block: 72px; background: var(--white); }
+    .route h2 { text-align: center; font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin-bottom: 8px; }
+    .route .intro { text-align: center; color: var(--muted); margin-bottom: 40px; }
+    .route-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
+    .steps { display: grid; gap: 14px; }
+    .step { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: start; padding: 20px; border: 1px solid var(--line); border-radius: 4px; }
+    .step-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--mint); color: var(--green); display: grid; place-items: center; }
+    .step h3 { font-size: 1.05rem; font-weight: 600; color: var(--green); margin-bottom: 2px; }
+    .step p { color: var(--muted); font-size: .92rem; }
+    .address-card { background: var(--green); color: var(--white); padding: 32px 28px; border-radius: 4px; display: grid; gap: 14px; }
+    .address-card .pin { color: var(--gold); }
+    .address-card h3 { font-family: var(--logo); font-size: 1.6rem; letter-spacing: .04em; }
+    .address-card p { color: rgba(255,255,255,.88); }
+    .address-card .btn { width: 100%; }
+    .btn-outline { border: 1px solid rgba(255,255,255,.7); color: var(--white); }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+    @media (max-width: 860px) { .route-grid { grid-template-columns: 1fr; } }
+
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; scroll-behavior: auto !important; }
       .marquee-track { animation: none; }
@@ -246,6 +265,7 @@
     <a href="#gargantillas">Gargantillas</a>
       <a href="#gargantillas">Gargantillas</a>
       <a href="#piedras">Piedras</a>
+      <a href="#como-llegar">Cómo llegar</a>
       <a href="#contacto">Contacto</a>
     </div>
   </nav>
@@ -257,6 +277,7 @@
     <a href="#collares">Collares</a>
     <a href="#pulseras">Pulseras</a>
     <a href="#piedras">Piedras</a>
+    <a href="#como-llegar">Cómo llegar</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
@@ -368,7 +389,37 @@
         <h2>SAN ÁNGEL</h2>
         <hr>
         <p>San Ángel TNT · San Ángel, 01000 Ciudad de México</p>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=San+%C3%81ngel+TNT%2C+San+%C3%81ngel%2C+01000+Ciudad+de+M%C3%A9xico%2C+CDMX" target="_blank" rel="noopener" class="btn btn-gold" style="margin-top:14px">Cómo llegar</a>
+        <a href="#como-llegar" class="btn btn-gold" style="margin-top:14px">Cómo llegar</a>
+      </div>
+    </section>
+
+    <section class="route" id="como-llegar">
+      <div class="container">
+        <h2>Cómo llegar</h2>
+        <p class="intro">Te esperamos en San Ángel, al sur de la Ciudad de México.</p>
+        <div class="route-grid">
+          <div class="steps">
+            <div class="step">
+              <span class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M8 21l1-4M16 21l-1-4"/><circle cx="8" cy="14" r=".8" fill="currentColor"/><circle cx="16" cy="14" r=".8" fill="currentColor"/></svg></span>
+              <div><h3>En Metrobús</h3><p>Toma la Línea 1 (Insurgentes) y bájate en la estación <strong>Dr. Gálvez</strong> o <strong>La Bombilla</strong>. De ahí son unos minutos caminando hacia San Ángel.</p></div>
+            </div>
+            <div class="step">
+              <span class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3zM5 11h14"/><circle cx="7.5" cy="13.5" r=".8" fill="currentColor"/><circle cx="16.5" cy="13.5" r=".8" fill="currentColor"/></svg></span>
+              <div><h3>En auto</h3><p>Busca <strong>“San Ángel TNT”</strong> en Google Maps o Waze con los botones de aquí. Hay estacionamientos públicos en la zona.</p></div>
+            </div>
+            <div class="step">
+              <span class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+              <div><h3>En taxi o app</h3><p>Pide tu viaje a <strong>San Ángel TNT, San Ángel, 01000 CDMX</strong>.</p></div>
+            </div>
+          </div>
+          <div class="address-card">
+            <svg class="pin" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <h3>Fiori en San Ángel</h3>
+            <p>San Ángel TNT<br>San Ángel, 01000<br>Ciudad de México, CDMX</p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=San+%C3%81ngel+TNT%2C+San+%C3%81ngel%2C+01000+Ciudad+de+M%C3%A9xico%2C+CDMX" target="_blank" rel="noopener" class="btn btn-gold">Abrir en Google Maps</a>
+            <a href="https://waze.com/ul?q=San+%C3%81ngel+TNT%2C+San+%C3%81ngel%2C+01000+Ciudad+de+M%C3%A9xico%2C+CDMX&amp;navigate=yes" target="_blank" rel="noopener" class="btn btn-outline">Abrir en Waze</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -427,7 +478,7 @@
             <li><a href="#pulseras">Pulseras</a></li>
             <li><a href="#gargantillas">Gargantillas</a></li>
             <li><a href="#piedras">Piedras</a></li>
-            <li><a href="#visitanos">Visítanos</a></li>
+            <li><a href="#como-llegar">Cómo llegar</a></li>
           </ul>
         </div>
         <div>
