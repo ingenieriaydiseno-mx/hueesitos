@@ -116,7 +116,7 @@
     .add:hover { background: var(--jade); color: #fff; border-color: var(--jade); }
 
     /* Piedras */
-    .stones-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .stones-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
     .stone { background: var(--bg); padding: 28px; display: grid; grid-template-columns: 44px 1fr; gap: 18px; align-items: start; }
     .swatch { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset -6px -8px 12px rgba(0,0,0,.22), inset 5px 6px 10px rgba(255,255,255,.35); }
     .stone h3 { font-size: 1.35rem; margin-bottom: 4px; }
@@ -234,7 +234,7 @@
         <div class="hero-text">
           <p class="eyebrow">Joyería Fiori</p>
           <h1>Piedras naturales, <em>hechas a mano</em></h1>
-          <p>Collares con sagrado corazón y pulseras de ojo de tigre, cuarzo rosa, lapislázuli y piedra volcánica. Para usar todos los días y para regalar.</p>
+          <p>Collares con perlas y sagrado corazón, y pulseras de ojo de tigre, cuarzo rosa, lapislázuli y piedra volcánica. Para usar todos los días y para regalar.</p>
           <div class="hero-cta">
             <a href="#tienda" class="btn btn-primary">Ver tienda</a>
             <a href="#" class="btn btn-line" data-wa>Escríbenos</a>
@@ -256,11 +256,11 @@
       <div class="container cat-grid">
         <a href="#tienda" class="cat" data-cat="collares">
           <img src="img/collar-corazon-rojo.jpg" alt="Collar de coral y perlas con sagrado corazón" loading="lazy" style="object-position: center 70%">
-          <div><h3>Collares</h3><span>Ver 4 piezas</span></div>
+          <div><h3>Collares</h3><span data-count="collares"></span></div>
         </a>
         <a href="#tienda" class="cat" data-cat="pulseras">
           <img src="img/pulsera-lapislazuli.jpg" alt="Pulseras de lapislázuli" loading="lazy">
-          <div><h3>Pulseras</h3><span>Ver 6 piezas</span></div>
+          <div><h3>Pulseras</h3><span data-count="pulseras"></span></div>
         </a>
       </div>
     </section>
@@ -297,6 +297,8 @@
           <div class="stone"><span class="swatch" style="background:#27408f"></span><div><h3>Lapislázuli</h3><p>Azul intenso con destellos. Se relaciona con la sabiduría.</p></div></div>
           <div class="stone"><span class="swatch" style="background:#7d5aa6"></span><div><h3>Amatista</h3><p>Morada. Se usa para la tranquilidad y el descanso.</p></div></div>
           <div class="stone"><span class="swatch" style="background:#2a2a2a"></span><div><h3>Piedra volcánica</h3><p>Porosa y ligera. Puedes ponerle una gota de tu aceite esencial favorito.</p></div></div>
+          <div class="stone"><span class="swatch" style="background:#f3ede4"></span><div><h3>Perla</h3><p>Natural y única: cada perla tiene su propia forma y brillo.</p></div></div>
+          <div class="stone"><span class="swatch" style="background:#151515"></span><div><h3>Ónix</h3><p>Negro profundo. Elegante, combina con todo.</p></div></div>
           <div class="stone"><span class="swatch" style="background:#b03c42"></span><div><h3>Sagrado corazón</h3><p>Dije dorado de tradición mexicana, símbolo de amor y fe.</p></div></div>
         </div>
       </div>
@@ -383,6 +385,10 @@
       { id: 2,  name: "Collar Corazón Rojo",     cat: "collares", material: "Coral y perlas · dorado",    img: "collar-corazon-rojo",      price: 350 },
       { id: 3,  name: "Collar Ágata y Corazón",  cat: "collares", material: "Ágata y perlas · dorado",    img: "collar-agata-corazon",     price: 380 },
       { id: 17, name: "Collar Piedras y Perlas", cat: "collares", material: "Piedras naturales y perlas", img: "collar-piedras-perlas",    price: 380 },
+      { id: 30, name: "Gargantilla Negra",       cat: "collares", material: "Ónix · cadena dorada",       img: "gargantilla-negra",        price: 280, tag: "Nuevo" },
+      { id: 31, name: "Gargantilla de Perlas",   cat: "collares", material: "Perlas · cadena dorada",     img: "gargantilla-perlas",       price: 320, tag: "Nuevo" },
+      { id: 32, name: "Collar Rosario de Perlas", cat: "collares", material: "Perlas, medalla y cruz",    img: "collar-rosario",           price: 420 },
+      { id: 33, name: "Collar Perla Barroca",    cat: "collares", material: "Perla barroca · dorado",     img: "collar-perla-barroca",     price: 300 },
       { id: 20, name: "Pulsera Ojo de Tigre",    cat: "pulseras", material: "Ojo de tigre",               img: "pulsera-ojo-tigre",        price: 180, tag: "Nuevo" },
       { id: 21, name: "Pulsera Cuarzo Rosa",     cat: "pulseras", material: "Cuarzo rosa",                img: "pulsera-cuarzo-rosa",      price: 180, tag: "Nuevo" },
       { id: 22, name: "Pulsera Lapislázuli",     cat: "pulseras", material: "Lapislázuli",                img: "pulsera-lapislazuli",      price: 180 },
@@ -542,6 +548,9 @@
     setLinks("data-wa", waLink("Hola Fiori, me interesa una de sus piezas"));
     setLinks("data-ig", INSTAGRAM);
     setLinks("data-fb", FACEBOOK);
+    document.querySelectorAll("[data-count]").forEach(el => {
+      el.textContent = `Ver ${PRODUCTS.filter(p => p.cat === el.dataset.count).length} piezas`;
+    });
     $("heroPrice").textContent = money(byId(3).price);
     $("year").textContent = new Date().getFullYear();
     renderProducts();
