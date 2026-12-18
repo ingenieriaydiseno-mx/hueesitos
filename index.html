@@ -255,6 +255,8 @@
       <a href="#collares">Collares</a>
       <a href="#pulseras">Pulseras</a>
     <a href="#gargantillas">Gargantillas</a>
+    <a href="#aretes">Aretes</a>
+      <a href="#aretes">Aretes</a>
       <a href="#gargantillas">Gargantillas</a>
       <a href="#piedras">Piedras</a>
       <a href="#contacto">Contacto</a>
@@ -372,6 +374,22 @@
       </div>
     </section>
 
+    <section class="shop" id="aretes">
+      <div class="container">
+        <div class="shop-head">
+          <button class="arrow" data-scroll="aretes" data-dir="-1" aria-label="Anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg>
+          </button>
+          <h2>Aretes</h2>
+          <button class="arrow" data-scroll="aretes" data-dir="1" aria-label="Siguiente">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="shop-all"><button class="link-all" data-all="aretes">Ver todo</button></div>
+        <div class="rail" id="rail-aretes"></div>
+      </div>
+    </section>
+
     <section class="visit" id="visitanos">
       <img src="img/collar-piedras-perlas.jpg" alt="" loading="lazy">
       <div class="container">
@@ -448,6 +466,7 @@
             <li><a href="#collares">Collares</a></li>
             <li><a href="#pulseras">Pulseras</a></li>
             <li><a href="#gargantillas">Gargantillas</a></li>
+            <li><a href="#aretes">Aretes</a></li>
             <li><a href="#piedras">Piedras</a></li>
             <li><a href="#visitanos">Visítanos</a></li>
           </ul>
@@ -540,6 +559,14 @@
       { id: 41, name: "Set de Pulseras Mar",      cat: "pulseras", material: "Chaquira turquesa y plateada",  img: "pulseras-mar",        dot: "#6cc3c4", price: 250, tag: "Nuevo" },
       { id: 42, name: "Set de Pulseras Rosa",     cat: "pulseras", material: "Chaquira rosa, lila y dorada",  img: "pulseras-rosa",       dot: "#e3a7b4", price: 250, tag: "Nuevo" },
       { id: 43, name: "Set de Pulseras Coral",    cat: "pulseras", material: "Chaquira naranja y turquesa",   img: "pulseras-coral",      dot: "#e2683a", price: 250, tag: "Nuevo" },
+      { id: 80, name: "Aretes Corazón Rojo",      cat: "aretes", material: "Sagrado corazón pintado a mano",  img: "arete-corazon-rojo",        dot: "#b3242e", price: 220, tag: "Nuevo" },
+      { id: 81, name: "Aretes Corazón Rosa",      cat: "aretes", material: "Sagrado corazón pintado a mano",  img: "arete-corazon-rosa",        dot: "#e84d8a", price: 220, tag: "Nuevo" },
+      { id: 82, name: "Aretes Corazón Turquesa",  cat: "aretes", material: "Sagrado corazón pintado a mano",  img: "arete-corazon-turquesa",    dot: "#2a8a9a", price: 220, tag: "Nuevo" },
+      { id: 83, name: "Aretes Corazón Negro",     cat: "aretes", material: "Sagrado corazón pintado a mano",  img: "arete-corazon-negro",       dot: "#1c1c1c", price: 220, tag: "Nuevo" },
+      { id: 84, name: "Aretes Corazón Filigrana", cat: "aretes", material: "Dorado · filigrana",              img: "arete-corazon-filigrana",   dot: "#cfa63e", price: 280, tag: "Nuevo" },
+      { id: 85, name: "Aretes Corazón y Flechas", cat: "aretes", material: "Plateado · corazón con flechas",  img: "arete-corazon-flechas",     dot: "#c9c9cc", price: 280, tag: "Nuevo" },
+      { id: 86, name: "Aretes Corazón Óvalo",     cat: "aretes", material: "Dorado · corazón en óvalo",       img: "arete-corazon-dorado-ovalo", dot: "#d4ad4a", price: 260, tag: "Nuevo" },
+      { id: 87, name: "Aretes Corazón Rosé",      cat: "aretes", material: "Oro rosa · corazón",              img: "arete-corazon-rosa-dorado", dot: "#e3a98c", price: 260, tag: "Nuevo" },
       { id: 20, name: "Pulsera Ojo de Tigre",     cat: "pulseras", material: "Ojo de tigre",               img: "pulsera-ojo-tigre",        dot: "#7a4a1e", price: 180 },
       { id: 21, name: "Pulsera Cuarzo Rosa",      cat: "pulseras", material: "Cuarzo rosa",                img: "pulsera-cuarzo-rosa",      dot: "#efc3c8", price: 180 },
       { id: 22, name: "Pulsera Lapislázuli",      cat: "pulseras", material: "Lapislázuli",                img: "pulsera-lapislazuli",      dot: "#27408f", price: 180 },
@@ -707,6 +734,7 @@
     renderRail("collares");
     renderRail("pulseras");
     renderRail("gargantillas");
+    renderRail("aretes");
     renderCart();
   </script>
 </body>
